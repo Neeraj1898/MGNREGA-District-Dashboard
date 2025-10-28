@@ -1,0 +1,8 @@
+
+{
+  "name": "MGNREGA District Dashboard",
+  "description": "A dashboard for low-literacy rural users to track MGNREGA performance in their district. It uses minimal text, icons, and audio cues in Hindi and English.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
